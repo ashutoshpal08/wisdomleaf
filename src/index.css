@@ -1,0 +1,24 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Outfit", "Segoe UI", sans-serif;
+  color: #1a1d26;
+  background:
+    radial-gradient(ellipse 90% 55% at 12% -10%, rgba(235, 0, 140, 0.2), transparent 55%),
+    radial-gradient(ellipse 70% 45% at 100% 0%, rgba(33, 36, 44, 0.12), transparent 50%),
+    linear-gradient(165deg, #f3f1f4 0%, #dddde3 48%, #cfd0d6 100%);
+  background-attachment: fixed;
+}
